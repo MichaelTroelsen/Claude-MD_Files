@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude plugin marketplace add:*)",
+      "Bash(claude plugin install taches-cc-resources)",
+      "Bash(claude plugin list:*)",
+      "Bash(claude plugin --help:*)",
+      "Bash(claude plugin marketplace --help:*)",
+      "Bash(claude plugin marketplace:*)",
+      "Bash(dir /s /b \"%USERPROFILE%\\.claude\\plugins\")",
+      "Bash(dir /s /b %APPDATA%claude-code)",
+      "Bash(findstr:*)",
+      "Bash(git init:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
